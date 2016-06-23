@@ -9,8 +9,8 @@ The following is a example of applying the tool on a null check from the FindBug
 ![](https://cloud.githubusercontent.com/assets/12694811/16297211/925befc8-3938-11e6-9b8a-66f35ad02eab.png)
 
 3. The code from the null check was extracted in 2 new methods who were moved in the class representing the type of the variable and the class replacing the case when the variable was null:
-![](https://cloud.githubusercontent.com/assets/12694811/16297209/925a1810-3938-11e6-8299-5e0a992effc4.png)
-![](https://cloud.githubusercontent.com/assets/12694811/16297212/925db5b0-3938-11e6-9f24-088acab41105.png)
+![](https://cloud.githubusercontent.com/assets/12694811/16299284/1defb1e2-3942-11e6-8996-e5be54712f5a.png)
+![](https://cloud.githubusercontent.com/assets/12694811/16299282/1dbaa0ce-3942-11e6-926e-aa2467769908.png)
 
 4. We ran the null finding algorithm and found two possible places where null should be replaced with an instance of the null class. We manually instantiate the variable in the first case:
 ![](https://cloud.githubusercontent.com/assets/12694811/16297208/925a0dde-3938-11e6-8abf-6465beb4ccb5.png)
