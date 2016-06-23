@@ -3,7 +3,7 @@ Welcome to the NullTerminator wiki!
 The following is a example of applying the tool on a null check from the FindBugs project:
 
 1. The initial null check
-![](https://cloud.githubusercontent.com/assets/12694811/16292920/73b8583c-391e-11e6-9f75-4e2757ab577f.png)
+![](https://cloud.githubusercontent.com/assets/12694811/16292986/0ecf6a0e-391f-11e6-81aa-446459eb4a8b.png)
 
 2. The replacement of the null check with the polymorphic call
 ![](https://cloud.githubusercontent.com/assets/12694811/16260851/ca0dd9d0-3871-11e6-931d-b02013961dcf.png)
