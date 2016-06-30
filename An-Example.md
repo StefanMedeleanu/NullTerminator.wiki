@@ -1,5 +1,3 @@
-Welcome to the NullTerminator wiki!
-
 The following is a example of applying the tool on a null check from the FindBugs project:
 
 1. The initial null check:
